@@ -143,6 +143,7 @@
 
 					$x = $link.clone()
 						.text('')
+						.attr({'aria-hidden': 'true', 'tabindex': '-1'})
 						.addClass('primary')
 						.appendTo($this);
 

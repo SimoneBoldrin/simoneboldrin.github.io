@@ -1,0 +1,11 @@
+PORTFOLIO SIMONE BOLDRIN — versione iniziale
+
+1. Estrai lo ZIP. Carica i file e le cartelle al livello principale del repository (non lo ZIP né una cartella contenitore). Se Windows nasconde .nojekyll, puoi anche crearlo da GitHub con Add file > Create new file.
+2. Sostituisci i file index.html e assets se GitHub lo richiede. I vecchi landing.html, generic.html, elements.html del template già online possono essere eliminati dal repository; non sono più collegati al sito.
+3. Per aggiornare un gioco: games/NOME/index.html contiene testo e link; cover.svg è un segnaposto grafico. Carica cover.jpg nella stessa cartella, poi sostituisci cover.svg con cover.jpg in index.html principale e nella pagina del gioco. Rimuovi la didascalia del segnaposto (figcaption).
+4. Carica PDF nella cartella del gioco e aggiungi i link nella sezione Rulebooks & materials. Non caricare materiali riservati: tutto il repository è pubblico.
+5. Aggiungi un indirizzo email pubblico alla sezione Contact di index.html quando lo avrai scelto.
+6. Per aggiungere un gioco duplica una cartella games e una tile <article> della homepage.
+7. Colori e layout: assets/css/portfolio.css. Il CSS principale e la maggior parte degli script di Forty sono invariati. Mantieni i crediti HTML5 UP e LICENSE.txt.
+
+Testi in inglese, immagini e download mancanti esplicitamente indicati. Tutte le schede sono bozze; verifica i testi prima della pubblicazione.

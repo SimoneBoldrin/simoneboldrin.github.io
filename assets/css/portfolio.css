@@ -1,0 +1,18 @@
+/* Portfolio-specific overrides; original Forty stylesheet remains untouched. */
+#banner.portfolio-banner { background-image: linear-gradient(120deg,#242943,#303b56); background-attachment: scroll; height: 55vh; min-height: 23em; max-height: 36em; }
+#banner.portfolio-banner:after { opacity: 0.1; }
+.tiles article.game-tile:before { background: linear-gradient(90deg,rgba(0,0,0,.32),rgba(0,0,0,.02)); opacity: 1; }
+.tiles article.game-tile:after { background: rgba(0,0,0,.1); }
+.tiles article.game-tile:hover:before { opacity: .35; }
+.tiles article.game-tile { min-height: 15em; height: 29vh; padding: 2.5em 3em; }
+.tiles article.game-tile:last-child:nth-child(odd) { width: 100% !important; }
+.tiles article.game-tile header { text-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.tiles article.game-tile .link.primary:focus-visible { outline: 3px solid white; outline-offset: -5px; }
+#contact > .inner { display: block; padding: 3em 0; }
+#contact > .inner > * { width: auto; padding: 0; }
+.game-page .eyebrow { font-size: .85em; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.5em; }
+.game-meta { font-size: 1.1em; margin-bottom: 1.5em; }
+.game-cover { position: relative; margin: 0 0 2em; overflow: hidden; aspect-ratio: 16/7; display: grid; place-items:center; }
+.game-cover img { width: 100%; height: 100%; object-fit: cover; display:block; }
+.game-cover figcaption { position: absolute; text-transform: uppercase; letter-spacing:.15em; font-weight:600; padding: .8em; background:rgba(20,25,40,.75); font-size:.8em; text-align:center; }
+@media (max-width: 736px) { #banner.portfolio-banner { min-height: 22em; height:auto; } .tiles article.game-tile { height: 12em; min-height: 12em; padding: 2em 1.5em; } .game-cover { aspect-ratio: 4/3; } }
