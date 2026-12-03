@@ -117,6 +117,19 @@
       .game-sheet .sheet-stat { padding: .8rem .35rem; }
       .game-sheet .sheet-stat strong { font-size: 1.15em; }
     }
+
+    /* Full-width USP row: four cards on desktop, two on tablet, one on mobile. */
+    .game-sheet .sheet-standout .sheet-features {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      width: 100%;
+      align-items: stretch;
+    }
+    @media (max-width: 980px) {
+      .game-sheet .sheet-standout .sheet-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .game-sheet .sheet-standout .sheet-features { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 </head>
 <body class="is-preload">
@@ -154,15 +167,13 @@
         <h2>Challenge your opponents. And your own instincts.</h2>
         <p>Rebel Animals is a fast-paced party game where familiar animal sounds can no longer be trusted. The same card can trigger different responses from different players, and even when it’s not your turn, you’re never really out of the action.</p>
       </div>
-      <section class="sheet-section sheet-split" aria-labelledby="standout">
-        <h2 id="standout" class="sheet-split-title">What makes it different</h2>
-        
-          <div class="sheet-features">
+      <section class="sheet-section sheet-standout" aria-labelledby="standout">
+        <h2 id="standout">What makes it different</h2>
+        <div class="sheet-features">
             <div class="sheet-feature"><span class="icon solid fa-brain" aria-hidden="true"></span><h3>Instincts work against you</h3><p>What you already know becomes your greatest obstacle.</p></div>
             <div class="sheet-feature"><span class="icon solid fa-random" aria-hidden="true"></span><h3>One card, different answers</h3><p>The correct response depends on who’s playing.</p></div>
             <div class="sheet-feature"><span class="icon solid fa-users" aria-hidden="true"></span><h3>Everyone stays involved</h3><p>Any player can suddenly be drawn into the action.</p></div>
             <div class="sheet-feature"><span class="icon solid fa-chart-line" aria-hidden="true"></span><h3>Escalating chaos</h3><p>Every elimination changes the challenge for those still playing.</p></div>
-          
         </div>
       </section>
       <section class="sheet-section sheet-split" aria-labelledby="modular">
