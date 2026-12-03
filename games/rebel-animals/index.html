@@ -5,12 +5,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rebel Animals | Simone Boldrin</title>
-  <meta name="description" content="A fast-paced party game of mixed-up animal sounds, quick reactions and escalating chaos. For 3–6 players, ages 8+, in 5–10 minutes." />
+  <meta name="description" content="A party game of quick reactions and animal sounds, where the same card can trigger different responses from different players!" />
   <link rel="stylesheet" href="../../assets/css/main.css" />
   <link rel="stylesheet" href="../../assets/css/portfolio.css" />
   <noscript><link rel="stylesheet" href="../../assets/css/noscript.css" /></noscript>
   <style>
-    /* Local overrides for this game sheet; shared Forty styles are unchanged. */
+/* Shared game sheet style, adapted from the existing Forty portfolio. */
     .game-sheet { --sheet-panel: #2e3450; --sheet-line: rgba(212,212,255,.14); }
     .game-sheet .eyebrow { margin-bottom: 1.3rem; }
     .game-sheet .sheet-title { margin: 0 0 .25em; font-size: clamp(2.4rem,5vw,4rem); line-height: 1.12; }
@@ -45,6 +45,40 @@
       .game-sheet .sheet-section { padding-top: 1.5rem; margin-top: 1.5rem; }
       .game-sheet .sheet-tagline { margin-bottom: 1.4rem; }
     }
+.game-sheet .sheet-kicker { color:#9bf1ff; text-transform:uppercase; font-size:.75em; letter-spacing:.12em; margin:0 0 .6rem; }
+.game-sheet .sheet-tags {display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.2rem;}
+.game-sheet .sheet-tag {border:1px solid var(--sheet-line);padding:.25rem .65rem;font-size:.8em;}
+.game-sheet .sheet-points {padding-left:1.2em;margin-bottom:0;}
+.game-sheet .sheet-points li {padding-left:.2em;margin-bottom:.5em;}
+.game-sheet .sheet-info {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:0;}
+.game-sheet .sheet-info div {background:var(--sheet-panel);padding:.8rem 1rem;}
+.game-sheet .sheet-info dt {font-size:.77em;text-transform:uppercase;letter-spacing:.08em;color:#9bf1ff;margin:0 0 .3em;}
+.game-sheet .sheet-info dd {margin:0;}
+.game-sheet .sheet-note {font-size:.88em;color:#dce0f2;}
+.game-sheet .sheet-links {display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem;}
+.game-sheet .sheet-links .button {white-space:normal;height:auto;min-height:3.5em;line-height:1.5;padding:.8em 1.2em;display:inline-flex;align-items:center;}
+@media(max-width:480px){.game-sheet .sheet-info{grid-template-columns:1fr;}}
+
+    .game-sheet .sheet-split {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:2rem;}
+    .game-sheet .sheet-split:has(figure[hidden]) {grid-template-columns:1fr;}
+    .game-sheet figure[hidden] {display:none!important;}
+    .game-sheet .sheet-photo {margin:0;min-width:0;}
+    .game-sheet .sheet-photo img {display:block;width:100%;height:auto;}
+    .game-sheet .sheet-photo figcaption {font-size:.75em;color:#dce0f2;margin-top:.6em;letter-spacing:.04em;}
+    .game-sheet .sheet-features {grid-template-columns:repeat(2,minmax(0,1fr));}
+    .game-sheet .sheet-feature h3 {line-height:1.35;}
+    .game-sheet .sheet-feature {padding:1rem;}
+    .game-sheet .sheet-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0;}
+    .game-sheet .sheet-facts div {border-left:2px solid #9bf1ff;padding:.25rem .9rem;}
+    .game-sheet .sheet-facts dt {font-size:1.4em;font-weight:600;line-height:1.3;}
+    .game-sheet .sheet-facts dd {margin:0;font-size:.85em;color:#dce0f2;}
+    .game-sheet .sheet-cta {background:var(--sheet-panel);padding:2rem;margin-top:2rem;border-top:1px solid var(--sheet-line);}
+    .game-sheet .sheet-cta h2 {margin-bottom:.5em;}
+    .game-sheet .sheet-cta p {margin-bottom:1.2em;}
+    .game-sheet .sheet-cta .button {white-space:normal;height:auto;min-height:3.5em;line-height:1.5;padding:.8em 1.2em;display:inline-flex;align-items:center;max-width:100%;}
+    .game-sheet .sheet-disclosure {font-size:.8em;color:#dce0f2;margin:1.4rem 0 0;}
+    @media(max-width:736px){.game-sheet .sheet-split{grid-template-columns:1fr;gap:1.25rem}.game-sheet .sheet-cta{padding:1.25rem}.game-sheet .sheet-facts{gap:.65rem}.game-sheet .sheet-facts dt{font-size:1.12em}}
+    @media(max-width:480px){.game-sheet .sheet-features{grid-template-columns:1fr}.game-sheet .sheet-facts{grid-template-columns:1fr}}
   </style>
 </head>
 <body class="is-preload">
@@ -61,65 +95,64 @@
       <li><a href="../../index.html#contact">Contact</a></li>
     </ul>
   </nav>
-  <main id="main" class="alt game-page game-sheet">
-    <section><div class="inner">
+  <main id="main" class="alt game-page game-sheet"><section><div class="inner">
       <p class="eyebrow"><a href="../../index.html#games">All games</a> / Prototype</p>
       <h1 class="sheet-title">Rebel Animals</h1>
-      <p class="sheet-tagline">A fast-paced party game of mixed-up animal sounds.</p>
+      <p class="sheet-tagline">Does the cow say MOO? Not today.</p>
       <div class="sheet-hero">
-        <figure class="sheet-cover"><img src="rebel_animals_cover.jpg" alt="Rebel Animals game artwork" /></figure>
+        <figure class="sheet-cover"><img src="rebel_animals_cover.jpg" alt="Rebel Animals game cover" /></figure>
         <div class="sheet-summary">
+          <p class="sheet-kicker">Party game · Real-time · Light weight</p>
           <div class="sheet-stats" aria-label="Game details">
-            <div class="sheet-stat"><span class="icon solid fa-users" aria-hidden="true"></span><strong>3–6</strong><span>Players</span></div>
+            <div class="sheet-stat"><span class="icon solid fa-users" aria-hidden="true"></span><strong>3–7</strong><span>Players · Best with 3–6</span></div>
             <div class="sheet-stat"><span class="icon solid fa-clock" aria-hidden="true"></span><strong>5–10 min</strong><span>Playtime</span></div>
             <div class="sheet-stat"><span class="icon solid fa-user" aria-hidden="true"></span><strong>8+</strong><span>Age</span></div>
             <div class="sheet-stat"><span class="icon solid fa-layer-group" aria-hidden="true"></span><strong>56</strong><span>Cards</span></div>
           </div>
-          <p>Animals have swapped their sounds. A cow might meow and a dog might croak. Can you remember who says what and react before your opponents?</p>
+          <h2>Challenge your opponents. And your own instincts.</h2>
+          <p>Rebel Animals is a fast-paced party game where familiar animal sounds can no longer be trusted. The same card can trigger different responses from different players, and even when it’s not your turn, you’re never really out of the action.</p>
           <p class="sheet-status">Playtested prototype · Seeking publisher</p>
         </div>
       </div>
-      <section class="sheet-section">
-        <h2>About the game</h2>
-        <p>Players must react to matching animal cards, choosing the correct sound according to the animal's current association. Simple rules turn familiar animal sounds into a playful challenge of speed, memory and attention.</p>
-        <p>As players are eliminated, their Rebel Animals become shared by everyone, adding new associations and increasing the challenge as the game progresses.</p>
-      </section>
-      <section class="sheet-section">
-        <h2>Key features</h2>
-        <div class="sheet-features">
-          <div class="sheet-feature"><span class="icon solid fa-bolt" aria-hidden="true"></span><h3>Fast reactions</h3><p>Think quickly and respond before your opponents.</p></div>
-          <div class="sheet-feature"><span class="icon solid fa-brain" aria-hidden="true"></span><h3>Mental mix-ups</h3><p>Unlearn familiar animal sounds and remember new associations.</p></div>
-          <div class="sheet-feature"><span class="icon solid fa-chart-line" aria-hidden="true"></span><h3>Escalating chaos</h3><p>Eliminated players' associations become shared, increasing the challenge.</p></div>
+      <section class="sheet-section sheet-split" aria-labelledby="standout">
+        <figure class="sheet-photo"><img src="components.jpg" alt="Rebel Animals card components" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
+        <div>
+          <h2 id="standout">What makes it different</h2>
+          <div class="sheet-features">
+            <div class="sheet-feature"><span class="icon solid fa-brain" aria-hidden="true"></span><h3>Instincts work against you</h3><p>What you already know becomes your greatest obstacle.</p></div>
+            <div class="sheet-feature"><span class="icon solid fa-random" aria-hidden="true"></span><h3>One card, different answers</h3><p>The correct response depends on who’s playing.</p></div>
+            <div class="sheet-feature"><span class="icon solid fa-users" aria-hidden="true"></span><h3>Everyone stays involved</h3><p>Any player can suddenly be drawn into the action.</p></div>
+            <div class="sheet-feature"><span class="icon solid fa-chart-line" aria-hidden="true"></span><h3>Escalating chaos</h3><p>Every elimination changes the challenge for those still playing.</p></div>
+          </div>
         </div>
       </section>
-      <!-- GALLERY: uncomment after uploading real photos. Adjust filenames as needed.
-      <section class="sheet-section">
-        <h2>Gallery &amp; Media</h2>
-        <div class="sheet-gallery">
-          <img src="components.jpg" alt="Game components" loading="lazy" />
-          <img src="prototype.jpg" alt="Physical prototype" loading="lazy" />
-          <img src="gameplay.jpg" alt="Rebel Animals gameplay" loading="lazy" />
+      <section class="sheet-section sheet-split" aria-labelledby="modular">
+        <div>
+          <h2 id="modular">Designed to grow</h2>
+          <p>A compact, 56-card base game designed as a modular system, with the potential for standalone themed editions, new combinations and larger groups.</p>
+          <div class="sheet-tags" aria-label="Design features"><span class="sheet-tag">Standalone editions</span><span class="sheet-tag">Mix &amp; match</span><span class="sheet-tag">Scalable player count</span></div>
+          <p class="sheet-note">Additional themed decks and extended configurations are development concepts.</p>
         </div>
+        <figure class="sheet-photo"><img src="prototype.jpg" alt="Physical Rebel Animals prototype" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
       </section>
-      -->
-      <section class="sheet-section">
-        <h2>Rulebooks &amp; Downloads</h2>
-        <p>Rulebooks and presentation materials are available on request.</p>
-        <!-- Enable only after the actual files have been uploaded.
-        <ul class="actions">
-          <li><a class="button" href="rules-en.pdf">Rules EN</a></li>
-          <li><a class="button" href="rules-it.pdf">Rules IT</a></li>
-          <li><a class="button" href="sell-sheet.pdf">Sell sheet</a></li>
-        </ul>
-        -->
+      <section class="sheet-section" aria-labelledby="development">
+        <h2 id="development">Development status</h2>
+        <dl class="sheet-facts">
+          <div><dt>~50</dt><dd>Individual playtesters</dd></div>
+          <div><dt>IT / EN</dt><dd>Available languages</dd></div>
+          <div><dt>Available</dt><dd>Physical prototype</dd></div>
+        </dl>
+        <p class="sheet-note" style="margin-top:1rem">Unpublished · Open to editorial collaboration</p>
       </section>
-      <section class="sheet-section sheet-contact">
-        <div><h2>Publisher enquiries</h2><p><a href="mailto:simoneboldringames@gmail.com">simoneboldringames@gmail.com</a></p></div>
-        <a class="button" href="mailto:simoneboldringames@gmail.com?subject=Rebel%20Animals">Contact the designer</a>
+      <section class="sheet-cta" aria-labelledby="publisher">
+        <h2 id="publisher">Interested in publishing Rebel Animals?</h2>
+        <p>Physical prototypes, full rules, sell sheet and gameplay video are available for editorial evaluation.</p>
+        <a class="button primary" href="mailto:simoneboldringames@gmail.com?subject=Rebel%20Animals%20-%20Publisher%20enquiry">Request pitch materials <span class="icon solid fa-arrow-right" aria-hidden="true"></span></a>
+        <p style="margin:.9rem 0 0"><a href="mailto:simoneboldringames@gmail.com">simoneboldringames@gmail.com</a></p>
       </section>
+      <p class="sheet-disclosure">Development note: AI tools were used for placeholder artwork, rulebook editing and translation. The game concept, rules and mechanics are original and human-designed.</p>
       <ul class="actions sheet-back"><li><a href="../../index.html#games" class="button">Back to games</a></li></ul>
-    </div></section>
-  </main>
+    </div></section></main>
   <footer id="footer"><div class="inner"><ul class="copyright"><li>&copy; Simone Boldrin</li><li>Design adapted from <a href="https://html5up.net">HTML5 UP</a> (CC BY 3.0)</li></ul></div></footer>
 </div>
 <script src="../../assets/js/jquery.min.js"></script>
