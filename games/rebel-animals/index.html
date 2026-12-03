@@ -79,6 +79,44 @@
     .game-sheet .sheet-disclosure {font-size:.8em;color:#dce0f2;margin:1.4rem 0 0;}
     @media(max-width:736px){.game-sheet .sheet-split{grid-template-columns:1fr;gap:1.25rem}.game-sheet .sheet-cta{padding:1.25rem}.game-sheet .sheet-facts{gap:.65rem}.game-sheet .sheet-facts dt{font-size:1.12em}}
     @media(max-width:480px){.game-sheet .sheet-features{grid-template-columns:1fr}.game-sheet .sheet-facts{grid-template-columns:1fr}}
+
+    /* Alignment: common two-column grid, consistent gaps and responsive stacking. */
+    .game-sheet { --sheet-gutter: clamp(1.25rem, 3vw, 2rem); }
+    .game-sheet .sheet-hero,
+    .game-sheet .sheet-split {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--sheet-gutter);
+      row-gap: 1.15rem;
+      align-items: start;
+    }
+    .game-sheet .sheet-cover,
+    .game-sheet .sheet-photo { width: 100%; min-width: 0; margin: 0; }
+    .game-sheet .sheet-cover img,
+    .game-sheet .sheet-photo img { display: block; width: 100%; height: auto; margin: 0; }
+    .game-sheet .sheet-cover { border: 0; }
+    .game-sheet .sheet-summary { display: grid; gap: .85rem; }
+    .game-sheet .sheet-summary .sheet-kicker,
+    .game-sheet .sheet-summary .sheet-stats,
+    .game-sheet .sheet-summary .sheet-status { margin: 0; }
+    .game-sheet .sheet-stats, .game-sheet .sheet-features { grid-auto-rows: 1fr; }
+    .game-sheet .sheet-stat { min-width: 0; justify-content: center; }
+    .game-sheet .sheet-stat span:last-child { line-height: 1.4; letter-spacing: .06em; }
+    .game-sheet .sheet-intro { margin-top: 1.5rem; }
+    .game-sheet .sheet-intro h2 { margin: 0 0 .6em; }
+    .game-sheet .sheet-intro p { margin: 0; }
+    .game-sheet .sheet-split > .sheet-split-title { grid-column: 1 / -1; margin: 0; }
+    .game-sheet .sheet-split > div { min-width: 0; }
+    .game-sheet .sheet-feature { min-width: 0; }
+    .game-sheet .sheet-split:has(figure[hidden]) { grid-template-columns: minmax(0, 1fr); }
+    @media (max-width: 736px) {
+      .game-sheet .sheet-hero, .game-sheet .sheet-split { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .game-sheet .sheet-features { grid-auto-rows: auto; }
+      .game-sheet .sheet-split > .sheet-split-title { margin: 0; }
+    }
+    @media (max-width: 480px) {
+      .game-sheet .sheet-stat { padding: .8rem .35rem; }
+      .game-sheet .sheet-stat strong { font-size: 1.15em; }
+    }
   </style>
 </head>
 <body class="is-preload">
@@ -109,15 +147,17 @@
             <div class="sheet-stat"><span class="icon solid fa-user" aria-hidden="true"></span><strong>8+</strong><span>Age</span></div>
             <div class="sheet-stat"><span class="icon solid fa-layer-group" aria-hidden="true"></span><strong>56</strong><span>Cards</span></div>
           </div>
-          <h2>Challenge your opponents. And your own instincts.</h2>
-          <p>Rebel Animals is a fast-paced party game where familiar animal sounds can no longer be trusted. The same card can trigger different responses from different players, and even when it’s not your turn, you’re never really out of the action.</p>
           <p class="sheet-status">Playtested prototype · Seeking publisher</p>
         </div>
       </div>
+      <div class="sheet-intro">
+        <h2>Challenge your opponents. And your own instincts.</h2>
+        <p>Rebel Animals is a fast-paced party game where familiar animal sounds can no longer be trusted. The same card can trigger different responses from different players, and even when it’s not your turn, you’re never really out of the action.</p>
+      </div>
       <section class="sheet-section sheet-split" aria-labelledby="standout">
-        <figure class="sheet-photo"><img src="rebel_animals_components.jpg" alt="Rebel Animals card components" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
+        <h2 id="standout" class="sheet-split-title">What makes it different</h2>
+        <figure class="sheet-photo"><img src="components.jpg" alt="Rebel Animals card components" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
         <div>
-          <h2 id="standout">What makes it different</h2>
           <div class="sheet-features">
             <div class="sheet-feature"><span class="icon solid fa-brain" aria-hidden="true"></span><h3>Instincts work against you</h3><p>What you already know becomes your greatest obstacle.</p></div>
             <div class="sheet-feature"><span class="icon solid fa-random" aria-hidden="true"></span><h3>One card, different answers</h3><p>The correct response depends on who’s playing.</p></div>
@@ -127,13 +167,13 @@
         </div>
       </section>
       <section class="sheet-section sheet-split" aria-labelledby="modular">
+        <h2 id="modular" class="sheet-split-title">Designed to grow</h2>
         <div>
-          <h2 id="modular">Designed to grow</h2>
           <p>A compact, 56-card base game designed as a modular system, with the potential for standalone themed editions, new combinations and larger groups.</p>
           <div class="sheet-tags" aria-label="Design features"><span class="sheet-tag">Standalone editions</span><span class="sheet-tag">Mix &amp; match</span><span class="sheet-tag">Scalable player count</span></div>
           <p class="sheet-note">Additional themed decks and extended configurations are development concepts.</p>
         </div>
-        <figure class="sheet-photo"><img src="rebel_animals_prototype.jpg" alt="Physical Rebel Animals prototype" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
+        <figure class="sheet-photo"><img src="prototype.jpg" alt="Physical Rebel Animals prototype" loading="lazy" onerror="this.parentElement.hidden=true" /></figure>
       </section>
       <section class="sheet-section" aria-labelledby="development">
         <h2 id="development">Development status</h2>
